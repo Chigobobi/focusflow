@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FocusFlow - Pomodoro & Jam Emas</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <main class="app">
+
+        <!-- bagian timer -->
+         <section class="card timer-card">
+            <h1>FocusFlow</h1>
+            <p class="subtitle"> Temukan jam emas produktifmu</p>
+
+            <div class="timer-display" id="timerDisplay">25.00</div>
+
+            <div class="energy-picker">
+                <span>Energi sekarang:</span>
+                <div class="energy-options">
+                    <button class="energy-btn" data-energy="1" title="Lelah">Lelah</button>
+                    <button class="energy-btn" data-energy="2" title="Normal">Normal</button>
+                    <button class="energy-btn" data-energy="3" title="Semangat">Semangat</button>
+                </div>
+            </div>
+
+            <div class="timer-controls">
+                <button id="startBtn">Mulai</button>
+                <button id="resetBtn" class="ghost">Reset</button>
+            </div>
+
+            <p class="hint" id="sessionHint">Pilih energimu dulu, lalu mulai fokus</p>
+         </section>
+
+         <!-- bagian statistik -->
+         <section class="card stats-card">
+            <h2>Statistik</h2>
+            <div class="stats-grid">
+                <div stat-box>
+                    <span class="stat-value" id="totalSessions">0</span>
+                    <span class="stat-label">Sesi Selesai</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-value" id="totalMinutes">0</span>
+                    <span class="stat-label">Menit Fokus</span>
+                </div>
+            </div>
+
+            <h3>Jam Emas Kamu</h3>
+            <p class="empty-hint" id="goldenHint">Belum ada data. Selesaikan minimal 3 sesi</p>
+            <ul class="golden-list" id="goldenList"></ul>
+            <button>Hapus Semua Data</button>
+          </section>
+    </main>
+
+    <script src="js/storage.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
